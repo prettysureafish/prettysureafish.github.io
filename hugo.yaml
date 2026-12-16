@@ -22,7 +22,11 @@ params:
     Content: My name Is Sugih Nugraha, i'm from indonesia and em idk bye-bye i guess.
   socialIcons:
     - name: github
-      url: https://github.com/username
+      url: https://github.com/prettysureafish
+    - name: youtube
+      url: https://youtube.com/@mightbeafish-x
+    - name: tiktok
+      url: https://tiktok.com/@might_be_a_fish
 menu:
   main:
     - name: Posts
