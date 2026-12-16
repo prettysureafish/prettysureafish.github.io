@@ -1,0 +1,39 @@
+baseURL: https://psaf.github.io/
+title: PSAF
+theme: PaperMod
+enableRobotsTXT: true
+pagination:
+  pagerSize: 8
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+params:
+  env: production
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowCodeCopyButtons: true
+  ShowBreadCrumbs: true
+  ShowPostNavLinks: true
+  ShowToc: true
+  homeInfoParams:
+    Title: HI!
+    Content: My name Is Sugih Nugraha, i'm from indonesia and em idk bye-bye i guess.
+  socialIcons:
+    - name: github
+      url: https://github.com/username
+menu:
+  main:
+    - name: Posts
+      url: /posts/
+      weight: 10
+    - name: Tags
+      url: /tags/
+      weight: 20
+    - name: Archives
+      url: /archives/
+      weight: 30
+    - name: Search
+      url: /search/
+      weight: 40
