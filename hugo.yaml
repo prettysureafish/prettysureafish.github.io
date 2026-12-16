@@ -32,9 +32,6 @@ menu:
     - name: Posts
       url: /posts/
       weight: 10
-    - name: Categories
-      url: /categories/
-      weight: 25
     - name: Tags
       url: /tags/
       weight: 20
