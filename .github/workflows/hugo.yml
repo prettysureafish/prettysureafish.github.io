@@ -16,7 +16,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  HUGO_VERSION: 0.172.2   # samakan dengan hasil `hugo version` di lokal
+  HUGO_VERSION: 0.172.3   # samakan dengan hasil `hugo version` di lokal
   TZ: Asia/Jakarta
 
 jobs:
