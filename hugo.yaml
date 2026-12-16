@@ -27,6 +27,8 @@ params:
       url: https://youtube.com/@mightbeafish-x
     - name: tiktok
       url: https://tiktok.com/@might_be_a_fish
+    - name: itchio
+      url: https://apparently-a-fish.itch.io/
 menu:
   main:
     - name: Posts
